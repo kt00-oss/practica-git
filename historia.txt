@@ -1,0 +1,19 @@
+HISTORIA I ORIGEN DE GIT
+
+Git va ser creat per Linus Torvalds l'any 2005,
+el mateix creador del nucli de Linux.
+
+Es va desenvolupar per facilitar el control de
+versions del codi font del projecte Linux.
+
+L'objectiu de Git és permetre guardar els canvis
+d'un projecte, consultar-ne l'historial i treballar
+amb diferents branques sense perdre informació.
+
+Actualment, Git s'utilitza en molts projectes
+de programació per facilitar el treball individual
+i en equip.
+
+GitHub és una plataforma que permet allotjar
+repositoris Git a Internet i compartir projectes
+amb altres desenvolupadors.
